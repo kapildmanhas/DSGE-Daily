@@ -2,8 +2,6 @@
 
 **An interactive 15-week course in DSGE modelling**, companion to *DSGE Modelling: A Primer* by **Kapil D. Manhas**.
 
-👉 **[Open the course: https://kapildmanhas.github.io/dsge-daily/](https://kapildmanhas.github.io/dsge-daily/ to https://kapildmanhas.github.io/DSGE-Daily/)**
-
 ## What's inside
 - 15 weeks, 105 lessons: from difference equations and the Ramsey model to New Keynesian models, Bayesian estimation, heterogeneous agents and HANK
 - 525 solved problems at three levels (Basic, Advanced, Tricky) with step-by-step solutions
